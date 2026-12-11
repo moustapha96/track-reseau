@@ -13,6 +13,7 @@ Téléchargez le fichier `HCT-NetMap-Setup-x.y.z.exe` de la version la plus réc
 - **Tableau de bord** : débit de la liaison, latence, pertes de paquets, sites les plus gourmands en bande passante.
 - **Analyse réseau** : inventaire des machines du réseau, détection des **conflits d'adresse IP** et du **clonage d'adresse MAC**, système estimé, ports ouverts, export CSV / JSON, scan de tous les sous-réseaux de la machine.
 - **Bande passante par terminal** : qui occupe la connexion, avec quoi et vers où, en temps réel, avec détection des gros consommateurs.
+- **Historique & alertes** : surveillance en continu (même page fermée) — nouvel appareil, appareil hors ligne, conflit d'IP/MAC, gros consommateur de bande passante — avec notification de bureau et webhook (Slack/Discord/Teams).
 - **Contrôle des connexions** : voyez les appareils connectés, déconnectés et bloqués de votre routeur ou de votre Wi-Fi (MikroTik, OpenWrt / Linux, UniFi) et déconnectez, bloquez ou débloquez-les depuis l'équipement lui-même, avec journal des actions.
 - **Accès distant** : console SSH (mot de passe ou clé privée, jusqu'à 5 sessions en onglets) et lancement du Bureau à distance Windows (RDP), avec vérification des empreintes SSH, journal des accès et verrou facultatif par mot de passe.
 - **Wi-Fi et réseau** : qualité de la liaison, réseaux voisins, cartographie, terminaux autour du point d'accès, traceroute.
