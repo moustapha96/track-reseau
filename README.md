@@ -10,6 +10,7 @@ Téléchargez le fichier `HCT-NetMap-Setup-x.y.z.exe` de la version la plus réc
 
 ## Ce que fait HCT NetMap
 
+- **Test de débit** : un seul bouton, mesure le débit réel descendant/montant à travers le point d'accès (ou la liaison filaire) utilisé, avec la latence au repos et sous charge.
 - **Tableau de bord** : débit de la liaison, latence, pertes de paquets, sites les plus gourmands en bande passante.
 - **Analyse réseau** : inventaire des machines du réseau, détection des **conflits d'adresse IP** et du **clonage d'adresse MAC**, système estimé, ports ouverts, export CSV / JSON, scan de tous les sous-réseaux de la machine.
 - **Bande passante par terminal** : qui occupe la connexion, avec quoi et vers où, en temps réel, avec détection des gros consommateurs.
